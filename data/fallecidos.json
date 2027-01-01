@@ -2,7 +2,7 @@
   "fuente": "Eurostat, tran_sf_railvi (datos de la Agencia Ferroviaria de la UE, ERA)",
   "enlace": "https://ec.europa.eu/eurostat/databrowser/view/tran_sf_railvi/default/table",
   "definicion": "Personas fallecidas en el acto o en los 30 días siguientes a un accidente ferroviario, excluidos los suicidios.",
-  "actualizado_eurostat": "2026-12-15T23:00:00+0100",
+  "actualizado_eurostat": "2026-12-16T11:00:00+0100",
   "years": {
     "2006": {
       "total": 56,
